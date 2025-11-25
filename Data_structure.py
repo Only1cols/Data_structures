@@ -19,7 +19,8 @@ while len(information) < total_tries:
     name = input("please enter your name: ")  # tells user to input their name
 
     if name == secret_word:
-        break  # breaks the loop and ends the prorgam early if user input (name) == stop
+        # breaks the loop and ends the prorgam early if user input (name) == stop
+        break
 
     # tells user to enter their age and is converted to an integer
     age = int(input("enter your age: "))
@@ -43,4 +44,4 @@ while len(information) < total_tries:
 # data as values
     information[name] = [age, gender, age_category]
 
-    print(information) #the program prints all the data collected.
+    print(information)  # the program prints all the data collected.
